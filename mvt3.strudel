@@ -1,0 +1,49 @@
+let m18_22 = stack(
+    note("<d4@0.75 d4@0.25 ~ d4@0.75 d4@0.25 ~@5 d4@0.75 d4@0.25 ~ d4@0.75 d4@0.25 ~@5>")
+        .s("gm_trumpet").transpose(-2),
+    note("<bb4@0.75 bb4@0.25 ~ bb4@0.75 bb4@0.25 ~@5 bb4@0.75 bb4@0.25 ~ bb4@0.75 bb4@0.25 ~@5>")
+        .s("gm_trumpet").transpose(-2),
+    note("<g3@0.75 g3@0.25 ~ g3@0.75 g3@0.25 ~@5 g3@0.75 g3@0.25 ~ g3@0.75 g3@0.25 ~@5>")
+        .s("gm_french_horn").transpose(-7),
+    note("<eb3@0.75 eb3@0.25 ~ eb3@0.75 eb3@0.25 ~@5 eb3@0.75 eb3@0.25 ~ eb3@0.75 eb3@0.25 ~@5>")
+        .s("gm_french_horn"), //lb1
+    note("<c3@0.75 c3@0.25 ~ c3@0.75 c3@0.25 ~@5 c3@0.75 c3@0.25 ~ c3@0.75 c3@0.25 ~@5>")
+        .s("gm_trombone"),
+
+).gain("<1@2 1.25@2 1@4 1.5@2 2@2 1@4>");
+
+let m22_26 = stack(
+    note("<d5@0.75 d5@0.25 ~ d5@0.75 d5@0.25 ~@13>")
+        .s("gm_flute"),
+    note("<bb4@0.75 bb4@0.25 ~ bb4@0.75 bb4@0.25 ~@13>")
+        .s("gm_flute"),
+    note("<e4@0.75 e4@0.25 ~ e4@0.75 e4@0.25 ~@13>")
+        .s("gm_clarinet").transpose(-2),
+    note("<c4@0.75 c4@0.25 ~ c4@0.75 c4@0.25 ~@13>")
+        .s("gm_clarinet").transpose(-2),
+    note("<d4@0.75 d4@0.25 ~ d4@0.75 d4@0.25 ~@13>")
+        .s("gm_alto_sax").transpose(-9),
+    note("<b3@0.75 b3@0.25 ~ b3@0.75 b3@0.25 ~@13>")
+        .s("gm_alto_sax").transpose(-9),
+    note("<c4@0.75 c4@0.25 ~ c4@0.75 c4@0.25 ~@5 a3@4 g3@4>")
+        .s("gm_tenor_sax").transpose(-14),
+    note("<g4@0.75 g4@0.25 ~ g4@0.75 g4@0.25 ~@5 e4@4 d4@4>")
+        .s("gm_baritone_sax").transpose(-21),
+    note("<e4@0.75 e4@0.25 ~ e4@0.75 e4@0.25 ~@13>")
+        .s("gm_trumpet").transpose(-2),
+    note("<c4@0.75 c4@0.25 ~ c4@0.75 c4@0.25 ~@13>")
+        .s("gm_trumpet").transpose(-2),
+    note("<a3@0.75 a3@0.25 ~ a3@0.75 a3@0.25 ~@13>")
+        .s("gm_french_horn").transpose(-7),
+    note("<f3@0.75 f3@0.25 ~ f3@0.75 f3@0.25 ~@5 g3@4 f2@4>")
+        .s("gm_french_horn"), //lb1
+    note("<d3@0.75 d3@0.25 ~ d3@0.75 d3@0.25 ~@5 g3@4 f2@4>")
+        .s("gm_trombone"),
+    note("<~@8 g2@4 f2@4>")
+        .s("gm_tuba")
+).gain("<1.5@12 2@4>");
+
+arrange(
+    [16, m18_22.cps(220/120)],
+    [16, m22_26.cps(220/120)],
+)
