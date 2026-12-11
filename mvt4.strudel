@@ -1,0 +1,18 @@
+let m25_29 = stack(
+    note("<~@4 d4@3 g4@3 f4@3 c5@3>")
+        .s("gm_alto_sax").transpose(-9),
+    note("<~@4 g4@6 bb4@6>")
+        .s("gm_tenor_sax").transpose(-14),
+    note("<g4@7.5 d4@0.5 g4@7.5 d4@0.5>")
+        .s("gm_baritone_sax").transpose(-21),
+    note("<~@4 f3@3 bb3@3 ab3@3 eb4@3>")
+        .s("gm_french_horn"), //lb1
+    note("<~@4 f3@6 ab3@6>")
+        .s("gm_trombone"),
+    note("<bb2@7.5 f2@0.5 bb2@7.5 f2@0.5>")
+        .s("gm_tuba"),
+);
+
+arrange(
+    [16, m25_29.cps(210/120)],
+)
