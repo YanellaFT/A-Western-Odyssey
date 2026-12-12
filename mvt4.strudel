@@ -70,8 +70,36 @@ let m35_39 = stack(
 
 ).gain("<2@4 1@12>");
 
+let m39_43 = stack (
+    note("<~ [ab5 bb5] [ab5 eb5] [bb5 ab5] eb5@1.5 bb5@0.5 ab5 eb5@2 [eb5 f5] eb5@5 ~>")
+        .s("gm_flute"),
+    note("<~ [bb4 c5] [bb4 f4] [c5 bb4] f4@1.5 c5@0.5 bb4 f4@2 [f4 g4] f4@5 ~>")
+        .s("gm_clarinet").transpose(-2),
+    note("<f5@7 f5 eb5@4 f5@4>")
+        .s("gm_alto_sax").transpose(-9),
+    note("<c5@7 c5 c5@4 d5@4>")
+        .s("gm_alto_sax").transpose(-9),
+    note("<f5@7 f5 db5@4 eb5@4>")
+        .s("gm_tenor_sax").transpose(-14),
+    note("<f4@6 f4 g4 ab4@4 bb4@2 bb4@2>")
+        .s("gm_baritone_sax").transpose(-21),
+    note("<~ [bb4 c5] [bb4 f4] [c5 bb4] f4@1.5 c5@0.5 bb4 f4@2 [f4 g4] f4@5 ~>")
+        .s("gm_trumpet").transpose(-2),
+    note("<eb5@7 eb5 db5@4 eb5@4>")
+        .s("gm_french_horn").transpose(-7),
+    note("<bb4@7 bb4 bb4@4 c5@4>")
+        .s("gm_french_horn").transpose(-7),
+    note("<eb4@7 ab4 gb3@4 ab3@4>")
+        .s("gm_french_horn"),
+    note("<ab3@7 eb3 eb3@4 f3@4>")
+        .s("gm_trombone"),
+    note("<ab2@6 ab2 bb2 cb3@4 db3@2 db2@2>")
+        .s("gm_tuba"),
+);
+
 arrange(
     [16, m25_29.cps(260/120)],
     [24, m29_35.cps(260/120)],
     [16, m35_39.cps(260/120)],
+    [16, m39_43.cps(260/120)],
 );
