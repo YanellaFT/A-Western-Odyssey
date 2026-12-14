@@ -184,6 +184,31 @@ let m59_67 = stack(
         .s("gm_tuba"),
 ).gain("<1.25@16 1@8 1.5@6 2@2>");
 
+let m67_71 = stack(
+    note("<eb6 [eb5 f5 gb5 ab5] [bb5 [ab5 gb5]] [eb5 f5 gb5 ab5] [[bb5 c6] db6] [eb6 eb5] [eb5 f5 gb5 ab5] [[bb5 c6] db6] [eb6 eb5] [eb5 f5 gb5 ab5] [bb5 [ab5 gb5]] [eb5 f5 gb5 ab5] [[bb5 c6] db6] [eb6 eb5] [eb5 f5 gb5 ab5] [[bb5 c6] db6]>")
+        .s("gm_flute"),
+    note("<f5 [f4 g4 ab4 bb4] [c5 [bb4 ab4]] [f4 g4 ab4 bb4] [[c5 d5] eb5] [f5 f4] [f4 g4 ab4 bb4] [[c5 d5] eb5] [f5 f4] [f4 g4 ab4 bb4] [c5 [bb4 ab4]] [f4 g4 ab4 bb4] [[c5 d5] eb5] [f5 f4] [f4 g4 ab4 bb4] [[c5 d5] eb5]>")
+        .s("gm_clarinet").transpose(-2),
+    note("<c5 [c5 d5 eb5 f5] [g5 [f5 eb5]] [c5 d5 eb5 f5] [[g5 a5] bb5] [c6 c5] [c5 d5 eb5 f5] [[g5 a5] bb5] [c6 c5] [c5 d5 eb5 f5] [g5 [f5 eb5]] [c5 d5 eb5 f5] [[g5 a5] bb5] [c6 c5] [c5 d5 eb5 f5] [[g5 a5] bb5]>")
+        .s("gm_alto_sax").transpose(-9),
+    note("<f5 [f4 g4 ab4 b4] [c5 [b4 ab4]] [f4 g4 ab4 b4] [[c5 d5] eb5] [f5 f4] [f4 g4 ab4 b4] [[c5 d5] eb5] [f5 f4] [f4 g4 ab4 b4] [c5 [b4 ab4]] [f4 g4 ab4 b4] [[c5 d5] eb5] [f5 f4] [f4 g4 ab4 b4] [[c5 d5] eb5]>")
+        .s("gm_tenor_sax").transpose(-14),
+    note("<c5 [c5 d5 eb5 f5] [g5 [f5 eb5]] [c5 d5 eb5 f5] [[g5 a5] bb5] [c6 c5] [c5 d5 eb5 f5] [[g5 a5] bb5] [c6 c5] [c5 d5 eb5 f5] [g5 [f5 eb5]] [c5 d5 eb5 f5] [[g5 a5] bb5] [c6 c5] [c5 d5 eb5 f5] [[g5 a5] bb5]>")
+        .s("gm_baritone_sax").transpose(-21),
+    note("<f5 ~@15>")
+        .s("gm_trumpet").transpose(-2),
+    note("<f4 ~@15>")
+        .s("gm_trumpet").transpose(-2),
+    note("<bb4 ~@11 eb4@1.5 db4@1.5 c4>")
+        .s("gm_french_horn").transpose(-7),
+    note("<eb4 ~@11 ab4@1.4 gb4@1.5 f4>")
+        .s("gm_french_horn"), //euph
+    note("<eb3 ~@11 ab4@1.4 gb4@1.5 f4>")
+        .s("gm_trombone"),
+    note("<eb3 ~@11 ab3@1.5 gb3@1.5 f3>")
+        .s("gm_tuba"),
+);
+
 arrange(
     [16, m25_29.cps(260/120)],
     [24, m29_35.cps(260/120)],
@@ -192,4 +217,5 @@ arrange(
     [32, m43_51.cps(260/120)],
     [32, m51_59.cps(260/120)],
     [32, m59_67.cps(260/120)],
+    [16, m67_71.cps(260/120)]
 );
