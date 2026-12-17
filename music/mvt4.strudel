@@ -358,6 +358,39 @@ let m89_95 = stack(
         .s("gm_tuba"),
 ).gain("<1@5 1.25@3 1.5@2 1.75@2 2@2 2.25@2 2.5@8>");
 
+let m95_99 = stack(
+    note("<f5 [~ f5] ~ f5 [~ f5] ~ f5 [c6 c6] ~ f5 c6@4 [d6 d6] [eb6 eb6] ~ f6 ~@2>")
+        .s("gm_flute"),
+    note("<f5 [~ f5] ~ f5 [~ f5] ~ f5 [f5 f5] ~ f5 c6@4 [f5 f5] [f5 f5] ~ f5 ~@2>")
+        .s("gm_flute"),
+    note("<g5 [~ g5] ~ g5 [~ g5] ~ g5 [g5 g5] ~ g4 d5@4 [eb5 eb5] [f5 f5] ~ g5 ~@2>")
+        .s("gm_clarinet").transpose(-2),
+    note("<g5 [~ g5] ~ g5 [~ g5] ~ g5 [d5 d5] ~ g4 d5@4 [g4 g4] [g4 g4] ~ g4 ~@2>")
+        .s("gm_clarinet").transpose(-2),
+    note("<d5 [~ d5] ~ d5 [~ d5] ~ d5 [d5 d5] ~ d5 a5@4 bb4 c5 ~ d5 ~@2>")
+        .s("gm_alto_sax").transpose(-9),
+    note("<d5 [~ d5] ~ d5 [~ d5] ~ d5 [a4 a4] ~ d5 a5@4 bb4 c5 ~ d5 ~@2>")
+        .s("gm_alto_sax").transpose(-9),
+    note("<g4 [~ g4] ~ g4 [~ g4] ~ g4 [g4 g4] ~@3 d5 d5@2 [g4 g4] [g4 g4] ~ g4 ~@2>")
+        .s("gm_tenor_sax").transpose(-14),
+    note("<d4 [~ d4] ~ d4 [~ d4] ~ d4 [d4 d4] ~@4 a4 g4 f4 e4 ~ d4 ~@2>")
+        .s("gm_baritone_sax").transpose(-21),
+    note("<g5 [~ g5] ~ g5 [~ g5] ~ g5 [g5 g5] ~ g4 d5@4 eb5@2 ~ g5 ~@2>")
+        .s("gm_trumpet").transpose(-2),
+    note("<g4 [~ g4] ~ g4 [~ g4] ~ g4 [d5 d5] ~ g4 d5@4 g4@2 ~ g4 ~@2>")
+        .s("gm_trumpet").transpose(-2),
+    note("<c5 [~ c5] ~ c5 [~ c5] ~ c5 [c5 c5] ~ c5 g4@4 ab4 bb4 ~ c5 ~@2>")
+        .s("gm_french_horn").transpose(-7),
+    note("<c5 [~ c5] ~ c5 [~ c5] ~ c5 [g4 g4] ~ c5 g4@4 ab4 bb4 ~ c5 ~@2>")
+        .s("gm_french_horn").transpose(-7),
+    note("<f3 [~ f3] ~ f4 [~ f3] ~ f3  [c4 c4] ~@3 eb4 c4@2 [db4 db4] [eb4 eb4] ~ f3 ~@2>")
+        .s("gm_french_horn"),
+    note("<f3 [~ f3] ~ f4 [~ f3] ~ f3  [f3 f3] ~@3 eb4 c4@2 [f3 f3] [f3 f3] ~ f3 ~@2>")
+        .s("gm_trombone"),
+    note("<f2 [~ f2] ~ f2 [~ f2] ~ f2 [f2 f2] ~@4 c3 bb2 ab2 g2 ~ f2 ~@2>")
+        .s("gm_tuba")
+).gain("<2.5@14 2.75@3 3@3>");
+
 arrange(
     [16, m25_29.cps(260/120)],
     [24, m29_35.cps(260/120)],
@@ -372,4 +405,5 @@ arrange(
     [16, m81_85.cps(130/120)],
     [16, m85_89.cps(260/120)],
     [24, m89_95.cps(260/120)],
+    [20, m95_99.cps(260/120)]
 );
